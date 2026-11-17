@@ -1,0 +1,50 @@
+{
+  "crs": "EPSG:31983",
+  "cell_size_m": 1000,
+  "origin_top_left": [
+    275000,
+    7436000
+  ],
+  "rows": 99,
+  "cols": 155,
+  "cells": 8205,
+  "min_coverage": 0.05,
+  "municipalities": 39,
+  "grid_version": "1",
+  "generated_at": "2026-11-17T18:33:50+00:00",
+  "region": {
+    "ibge_metropolitan_region": "04901",
+    "name": "Região Metropolitana de São Paulo"
+  },
+  "sources": [
+    {
+      "name": "IBGE malhas municipais (API v3, qualidade maxima)"
+    },
+    {
+      "name": "ANADEM v1 (ANA/UFRGS)",
+      "url": "https://metadados.snirh.gov.br/files/anadem_v1_tiles/anadem_v1_23K.tif"
+    },
+    {
+      "name": "OpenStreetMap (Overpass API), © OpenStreetMap contributors, ODbL",
+      "classes": [
+        "motorway",
+        "trunk",
+        "primary",
+        "secondary"
+      ]
+    }
+  ],
+  "terrain_version": "2",
+  "terrain_spec": {
+    "dem_resolution_m": 25,
+    "stream_area_km2": 0.5,
+    "hand_max_m": 5.0,
+    "flat_slope_deg": 2.0,
+    "drainage_saturation_km2": 100.0,
+    "w_hand": 0.5,
+    "w_flat": 0.25,
+    "w_drainage": 0.25,
+    "dem_buffer_m": 5000
+  },
+  "dem": "anadem"
+}
