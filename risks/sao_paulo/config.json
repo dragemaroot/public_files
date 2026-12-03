@@ -1,0 +1,30 @@
+{
+  "id": "sao_paulo",
+  "name": "São Paulo (RMSP)",
+  "center": [
+    -46.4516,
+    -23.62385
+  ],
+  "zoom": 9.8,
+  "cells_count": 7358,
+  "covering_tile": {
+    "z": 7,
+    "x": 47,
+    "y": 72,
+    "bounds": [
+      -47.8125,
+      -24.527135,
+      -45.0,
+      -21.943046
+    ]
+  },
+  "files": {
+    "boundary": "contorno.geojson",
+    "centers": "centers.json.gz",
+    "dem_60m": "dem_60m.i8.gz",
+    "dem_60m_meta": "dem_60m_meta.json",
+    "flood_60m": "flood_60m.i8.gz",
+    "flood_60m_meta": "flood_60m_meta.json",
+    "tile_info": "tile_info.json"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "porto_alegre",
+  "name": "Porto Alegre",
+  "center": [
+    -51.15755,
+    -30.10075
+  ],
+  "zoom": 11.0,
+  "cells_count": 558,
+  "covering_tile": {
+    "z": 8,
+    "x": 91,
+    "y": 150,
+    "bounds": [
+      -52.03125,
+      -30.751278,
+      -50.625,
+      -29.53523
+    ]
+  },
+  "files": {
+    "boundary": "contorno.geojson",
+    "centers": "centers.json.gz",
+    "dem_60m": "dem_60m.i8.gz",
+    "dem_60m_meta": "dem_60m_meta.json",
+    "flood_60m": "flood_60m.i8.gz",
+    "flood_60m_meta": "flood_60m_meta.json",
+    "tile_info": "tile_info.json"
+  }
+}

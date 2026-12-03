@@ -1,0 +1,30 @@
+{
+  "id": "rio",
+  "name": "Rio de Janeiro",
+  "center": [
+    -43.44895,
+    -22.9142
+  ],
+  "zoom": 10.5,
+  "cells_count": 1236,
+  "covering_tile": {
+    "z": 7,
+    "x": 48,
+    "y": 72,
+    "bounds": [
+      -45.0,
+      -24.527135,
+      -42.1875,
+      -21.943046
+    ]
+  },
+  "files": {
+    "boundary": "contorno.geojson",
+    "centers": "centers.json.gz",
+    "dem_60m": "dem_60m.i8.gz",
+    "dem_60m_meta": "dem_60m_meta.json",
+    "flood_60m": "flood_60m.i8.gz",
+    "flood_60m_meta": "flood_60m_meta.json",
+    "tile_info": "tile_info.json"
+  }
+}
